@@ -1,0 +1,29 @@
+[00:00:00.964] Server  LOG     
+[00:00:00.964] Server  LOG        We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+[00:00:00.965] Server  LOG        The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+[00:00:00.966] Server  LOG        	- include was updated to add '.next/dev/types/**/*.ts'
+[00:00:00.966] Server  LOG     
+[00:00:00.967] Server  LOG        The following mandatory changes were made to your tsconfig.json:
+
+[00:00:00.967] Server  LOG        	- jsx was set to react-jsx (next.js uses the React automatic runtime)
+[00:00:00.967] Server  LOG     
+[00:00:01.172] Server  LOG      ✓ Ready in 799ms
+[00:00:20.634] Server  LOG      ○ Compiling / ...
+[00:00:22.805] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:23.644] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:59.426] Server  LOG      ✓ Compiled in 113ms
+[00:05:00.198] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:05:18.094] Server  LOG      ✓ Compiled in 83ms
+[00:06:51.739] Server  LOG      ✓ Compiled in 86ms
+[00:09:19.098] Server  LOG      ✓ Compiled in 65ms
+[00:10:04.296] Server  LOG      ✓ Compiled in 55ms
+[00:10:44.390] Server  LOG      ✓ Compiled in 66ms
+[00:13:30.587] Server  LOG      ✓ Compiled in 70ms
+[00:16:05.015] Server  LOG      ✓ Compiled in 53ms
+[00:17:51.799] Server  LOG      ✓ Compiled in 55ms
+[00:18:36.800] Server  LOG      ✓ Compiled in 71ms
+[00:19:30.843] Server  LOG      ✓ Compiled in 59ms
+[00:21:48.654] Server  LOG      ✓ Compiled in 65ms
+[00:22:37.555] Server  LOG      ✓ Compiled in 80ms
+[00:23:21.528] Server  LOG      ✓ Compiled in 109ms
